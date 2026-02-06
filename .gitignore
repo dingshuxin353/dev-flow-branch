@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Runtime files (workspace-level)
+.workflow-status.json
+
+# Workflow documents (workspace-level)
+docs/roadmap.md
+docs/sprint-plan.md
+docs/prd/
+docs/test-cases/
+docs/test-reports/
+
+# Local skill runtime folder in target projects
+.claude/
